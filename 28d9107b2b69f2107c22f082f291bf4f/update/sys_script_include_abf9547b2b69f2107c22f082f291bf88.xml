@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_script_include">
+    <sys_script_include action="INSERT_OR_UPDATE">
+        <access>package_private</access>
+        <active>false</active>
+        <api_name>x_snc_rlgdev_dwd1.snctest2</api_name>
+        <caller_access/>
+        <client_callable>false</client_callable>
+        <description/>
+        <mobile_callable>false</mobile_callable>
+        <name>snctest2</name>
+        <sandbox_callable>false</sandbox_callable>
+        <script><![CDATA[var snctest2 = Class.create();
+snctest2.prototype = {
+    initialize: function() {
+    },
+
+    type: 'snctest2'
+};]]></script>
+        <sys_class_name>sys_script_include</sys_class_name>
+        <sys_created_by>ravindra.lelgonda@snc</sys_created_by>
+        <sys_created_on>2025-12-08 00:06:14</sys_created_on>
+        <sys_id>abf9547b2b69f2107c22f082f291bf88</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>snctest2</sys_name>
+        <sys_package display_value="rlgdev_dwd1" source="x_snc_rlgdev_dwd1">28d9107b2b69f2107c22f082f291bf4f</sys_package>
+        <sys_policy>read</sys_policy>
+        <sys_scope display_value="rlgdev_dwd1">28d9107b2b69f2107c22f082f291bf4f</sys_scope>
+        <sys_update_name>sys_script_include_abf9547b2b69f2107c22f082f291bf88</sys_update_name>
+        <sys_updated_by>ravindra.lelgonda@snc</sys_updated_by>
+        <sys_updated_on>2025-12-08 00:06:14</sys_updated_on>
+    </sys_script_include>
+</record_update>
